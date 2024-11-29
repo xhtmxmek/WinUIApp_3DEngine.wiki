@@ -1,4 +1,4 @@
-##MeshProcessor를 위한 작업예정
+## MeshProcessor를 위한 작업예정
 
 Scene에 PrimitiveComponent가 추가될때  리소스 기본을 바탕으로 기본 렌더 리소스 생성. (VertexBuffer, IndexBuffer, Texture)
 2)스태틱 메시는 버텍스 버퍼를 공유함. morphableMesh는 독립적인 버텍스를 가짐. 따라서 스태틱 메시는 테이블에서 버텍스 버퍼를 검색하여 참조. 모프메시는 그냥 생성.
